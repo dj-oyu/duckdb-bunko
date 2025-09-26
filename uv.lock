@@ -399,6 +399,21 @@ wheels = [
 ]
 
 [[package]]
+name = "lindera-py"
+version = "0.45.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/50/dc/2a01e68fa03dd6354e2de177c42901f2f3e1d031797c0ffc12e138307b66/lindera_py-0.45.0.tar.gz", hash = "sha256:9bc0be02c5ae4cc49ec9e7da55644e02244cb791b5bd8f72e608883316dfedb1", size = 148590, upload-time = "2025-08-02T14:18:51.302Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/1b/a9/0cc895b0bd7ca3feea9d8dc48293f2f4737886d191240a7366f895b0ff36/lindera_py-0.45.0-cp313-cp313-macosx_10_12_x86_64.whl", hash = "sha256:0f1b907b7eaeb585efe63a8166840fda274a1e77e752ce18c82e51b3f483e704", size = 41736053, upload-time = "2025-08-02T14:18:34.815Z" },
+    { url = "https://files.pythonhosted.org/packages/47/90/0491d0082cab45c4ea81983e5ed4636a05f3486e20ba4985fa39d6799083/lindera_py-0.45.0-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:ec4067ec92b17acd883742fb590947bf43c16b855240b6153fa00c6fe68a5cea", size = 41979207, upload-time = "2025-08-02T14:18:26.354Z" },
+    { url = "https://files.pythonhosted.org/packages/44/bd/6371f79d352a9f744d1ea34d0b13686c58b5f37399d0febc45af3798d904/lindera_py-0.45.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:b23e0e03c60089c6bd8ff597b1379e89bf52c98da5cecac903cc2c7155179517", size = 41832055, upload-time = "2025-08-02T14:17:30.605Z" },
+    { url = "https://files.pythonhosted.org/packages/6c/69/e231c654817952c8b527a78074ff3444cbdf0ff2216136e4769837201947/lindera_py-0.45.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:1a2e492a9822b0ace6c667cef7d535afed6e1f576d4e712a44626cfcfef60558", size = 41907234, upload-time = "2025-08-02T14:18:03.086Z" },
+    { url = "https://files.pythonhosted.org/packages/a3/12/f9f29a5877ebb7c6066897569836b6b70faa99a4331410e7a7ffda6c1c0a/lindera_py-0.45.0-cp313-cp313-win_amd64.whl", hash = "sha256:daf4ab9bff6b42c1f37671fdbeea80905cb770cd5a083337cf9481396606f35b", size = 41521879, upload-time = "2025-08-02T14:18:45.955Z" },
+    { url = "https://files.pythonhosted.org/packages/56/00/421f844043a6cba288b42d6f8b535cb2a6b99e7554cbe34e0c0a87d2d4c9/lindera_py-0.45.0-cp313-cp313t-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:892a035ae6a2016744a9600e65c443dcab2a414649c1c1d89c18985109cedea0", size = 41833132, upload-time = "2025-08-02T14:17:34.021Z" },
+    { url = "https://files.pythonhosted.org/packages/fc/cf/154953017d0daa7e6c7d0a2098ef926e39f509f213dce74cf208b1b40ff4/lindera_py-0.45.0-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:d854cb3e78471ead75213c905cb5628cc1fb5a8c923305337e24c1cdd8714050", size = 41907868, upload-time = "2025-08-02T14:18:06.327Z" },
+]
+
+[[package]]
 name = "markupsafe"
 version = "3.0.2"
 source = { registry = "https://pypi.org/simple" }
@@ -761,14 +776,20 @@ source = { virtual = "." }
 dependencies = [
     { name = "duckdb" },
     { name = "ipykernel" },
+    { name = "lindera-py" },
     { name = "streamlit" },
+    { name = "streamlit-book" },
+    { name = "streamlit-searchbox" },
 ]
 
 [package.metadata]
 requires-dist = [
     { name = "duckdb", specifier = ">=1.4.0" },
     { name = "ipykernel", specifier = ">=6.30.1" },
+    { name = "lindera-py", specifier = ">=0.45.0" },
     { name = "streamlit", specifier = ">=1.50.0" },
+    { name = "streamlit-book", specifier = ">=0.7.6" },
+    { name = "streamlit-searchbox", specifier = ">=0.1.23" },
 ]
 
 [[package]]
@@ -989,6 +1010,42 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/d6/f6/f7d3a0146577c1918439d3163707040f7111a7d2e7e2c73fa7adeb169c06/streamlit-1.50.0.tar.gz", hash = "sha256:87221d568aac585274a05ef18a378b03df332b93e08103fffcf3cd84d852af46", size = 9664808, upload-time = "2025-09-23T19:24:00.31Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/2a/38/991bbf9fa3ed3d9c8e69265fc449bdaade8131c7f0f750dbd388c3c477dc/streamlit-1.50.0-py3-none-any.whl", hash = "sha256:9403b8f94c0a89f80cf679c2fcc803d9a6951e0fba542e7611995de3f67b4bb3", size = 10068477, upload-time = "2025-09-23T19:23:57.245Z" },
+]
+
+[[package]]
+name = "streamlit-book"
+version = "0.7.6"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "streamlit" },
+    { name = "streamlit-option-menu" },
+]
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/75/89/62e252995cbef4d40068f6e2967f41bc9cb6c5f23b0b8ecd8bd3c28101e3/streamlit_book-0.7.6-py3-none-any.whl", hash = "sha256:dda6a2e7dde5a5c8ef14327933abe7398f7a20c184b98460bfa5020d847dd802", size = 28473, upload-time = "2024-07-03T13:50:48.98Z" },
+]
+
+[[package]]
+name = "streamlit-option-menu"
+version = "0.4.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "streamlit" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/5e/27/72dc451cdaef1714fd0d75cc430e50a06c12c9046295fdf1f94af1b766eb/streamlit-option-menu-0.4.0.tar.gz", hash = "sha256:48ec69d59e547fa2fa4bfae001620df8af56a80de2f765ddbb9fcbfb84017129", size = 827290, upload-time = "2024-10-09T14:51:01.685Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/fd/52/2f525ad4262dc83d67297f69ec5afcee1438b9e9ae22aa318396725ddbed/streamlit_option_menu-0.4.0-py3-none-any.whl", hash = "sha256:a55fc7554047b6db371595af2182e435b8a2c715ee6124e8543685bd4670b07e", size = 829255, upload-time = "2024-10-09T14:50:59.707Z" },
+]
+
+[[package]]
+name = "streamlit-searchbox"
+version = "0.1.23"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "streamlit" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/5d/e0/58eaef3b16dc930395ddcb08fe6f00eadac474b1410ca2784ac66dcf821a/streamlit_searchbox-0.1.23.tar.gz", hash = "sha256:b72de0829d3b962f0d468d1115b73879607872c59c7a97642baba343543f1856", size = 842254, upload-time = "2025-08-10T07:09:16.767Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/cc/9e/693acc67545940c328217bd19d693c80bcd2eaa55729701658d4e508cdb1/streamlit_searchbox-0.1.23-py3-none-any.whl", hash = "sha256:fe82cee487c5cdd45d3bff6d1d80b4296ffd1899b55e57e8f22cce6acc790518", size = 845417, upload-time = "2025-08-10T07:09:15.247Z" },
 ]
 
 [[package]]
